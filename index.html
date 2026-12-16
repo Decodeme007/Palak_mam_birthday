@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Palak Yadav Ma'am! 🎉</title>
+  <meta
+    name="description"
+    content="An officially unofficial, mildly chaotic birthday tribute for the one and only Palak Yadav Ma'am."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="balloons-layer" class="balloons-layer" aria-hidden="true"></div>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker-wrap" role="region" aria-label="Birthday Breaking News">
+    <div class="ticker-track">
+      <span>🚨 BREAKING NEWS: PALAK YADAV MA'AM JUST LEVELED UP!</span>
+      <span>🔴 RED SWEATER DRIP CONFIRMED AT 1000%</span>
+      <span>🎂 MANDATORY TREAT DEMAND PETITION SIGNED BY EVERYONE</span>
+      <span>👑 OFFICIALLY TOO COOL TO AGE</span>
+      <span>🚨 BREAKING NEWS: PALAK YADAV MA'AM JUST LEVELED UP!</span>
+      <span>🔴 RED SWEATER DRIP CONFIRMED AT 1000%</span>
+      <span>🎂 MANDATORY TREAT DEMAND PETITION SIGNED BY EVERYONE</span>
+      <span>👑 OFFICIALLY TOO COOL TO AGE</span>
+    </div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-pill">
+        <span class="dot"></span>
+        <span>MA'AM EDITION • VOL. BDAY</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="music-toggle" class="btn btn-small btn-outline" type="button" aria-pressed="false">
+          🎵 Play Birthday Anthem
+        </button>
+        <button id="confetti-btn" class="btn btn-small btn-primary" type="button">
+          🎉 Blast Confetti
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow-badge">✨ OFFICIAL BIRTHDAY GAZETTE ✨</div>
+        <h1>
+          Happy Birthday,<br />
+          <span class="highlight-name">Palak Yadav Ma'am!</span>
+        </h1>
+        <p class="hero-subtitle">
+          Celebrating the legend who can silence a noisy room with one raised eyebrow,
+          rock a red knit sweater like it's Paris Fashion Week, and somehow still smile
+          through everyone's daily chaos.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#treat-petition" class="btn btn-primary btn-lg">
+            🍕 Claim Official Birthday Verdict
+          </a>
+          <button id="roast-btn" class="btn btn-secondary btn-lg" type="button">
+            🎲 Generate Funny Wish
+          </button>
+        </div>
+
+        <!-- Live Funny Fortune Box -->
+        <div class="fortune-card" id="fortune-card" aria-live="polite">
+          <div class="fortune-label">🔮 MA'AM'S BIRTHDAY PROPHECY</div>
+          <p id="fortune-text">
+            Click "Generate Funny Wish" to unlock your scientifically questionable birthday forecast!
+          </p>
+        </div>
+      </div>
+
+      <!-- Photo Showcase Card -->
+      <div class="hero-photo-col">
+        <div class="magazine-frame" id="magazine-frame">
+          <div class="mag-header">
+            <span class="mag-title">ICONIC</span>
+            <span class="mag-issue">SPECIAL ISSUE</span>
+          </div>
+
+          <div class="photo-viewport">
+            <img
+              id="maam-photo"
+              src="./assets/palak.jpg"
+              alt="Palak Yadav Ma'am smiling in a bright red patterned sweater"
+              class="maam-photo"
+            />
+            <div class="photo-sticker sticker-top-left" id="sticker-badge">100% ICON</div>
+            <div class="photo-sticker sticker-bottom-right">NO BAD VIBES ALLOWED</div>
+            <div class="caption-overlay" id="photo-caption">
+              "Walking away from responsibilities like..."
+            </div>
+          </div>
+
+          <div class="mag-footer">
+            <div class="mag-controls">
+              <button class="chip-btn active" data-mode="full" type="button">📸 Full Pose</button>
+              <button class="chip-btn" data-mode="zoom" type="button">🔍 VIP Closeup</button>
+              <button class="chip-btn" data-mode="retro" type="button">🎞️ 90s Legend</button>
+            </div>
+            <button id="caption-cycle-btn" class="btn-link" type="button">
+              💬 Switch Funny Caption →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ma'am Audit / Funny Report Card -->
+    <section class="section" id="report-card">
+      <div class="section-head">
+        <span class="section-tag">📊 ANNUAL PERFORMANCE REVIEW</span>
+        <h2>The Official Palak Ma'am Audit</h2>
+        <p>Totally unbiased data collected from reliable sources (mostly vibes).</p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-top">
+            <span class="stat-emoji">🧥</span>
+            <span class="stat-score">1000 / 10</span>
+          </div>
+          <h3>Red Sweater Drip</h3>
+          <p>Outshone the whole room without even trying. Fashion police retired immediately.</p>
+          <div class="meter"><div class="meter-fill" style="--target: 100%"></div></div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-top">
+            <span class="stat-emoji">🧘‍♀️</span>
+            <span class="stat-score">99.9%</span>
+          </div>
+          <h3>Patience With Chaos</h3>
+          <p>Only drops to 12% when someone asks the exact question she answered 4 seconds ago.</p>
+          <div class="meter"><div class="meter-fill" style="--target: 96%"></div></div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-top">
+            <span class="stat-emoji">☕</span>
+            <span class="stat-score">INFINITE</span>
+          </div>
+          <h3>Main Character Energy</h3>
+          <p>Even the background crew looks proud just to be in the same frame.</p>
+          <div class="meter"><div class="meter-fill" style="--target: 99%"></div></div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-top">
+            <span class="stat-emoji">🍕</span>
+            <span class="stat-score">PENDING</span>
+          </div>
+          <h3>Birthday Treat Status</h3>
+          <p>Currently under urgent review below. Spoiler: escaping is mathematically impossible.</p>
+          <div class="meter"><div class="meter-fill meter-warn" style="--target: 85%"></div></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Cake Section -->
+    <section class="section cake-section" id="cake-section">
+      <div class="cake-card">
+        <div class="cake-info">
+          <span class="section-tag">🕯️ ZERO-CALORIE CELEBRATION</span>
+          <h2>Make a Wish &amp; Blow the Candles!</h2>
+          <p id="cake-status">
+            Click individual flames or smash the button below. Warning: blowing them out legally binds
+            this year to extra happiness and zero Monday mornings.
+          </p>
+          <div class="cake-actions">
+            <button id="mic-blow-btn" class="btn btn-secondary" type="button">
+              🎙️ Enable Mic &amp; Blow!
+            </button>
+            <button id="blow-all-btn" class="btn btn-primary" type="button">
+              🌬️ Blow All Candles!
+            </button>
+            <button id="relight-btn" class="btn btn-outline" type="button">
+              🔥 Relight Candles
+            </button>
+          </div>
+          <div class="mic-meter-wrap hidden" id="mic-meter-wrap">
+            <span class="mic-label" id="mic-label">🎙️ Listening... blow into your mic!</span>
+            <div class="mic-bar"><div class="mic-fill" id="mic-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="cake-stage" aria-label="Interactive birthday cake">
+          <div class="candles-row" id="candles-row">
+            <button class="candle" type="button" aria-label="Candle 1">
+              <span class="flame"></span>
+              <span class="smoke">💨</span>
+              <span class="wax"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Candle 2">
+              <span class="flame"></span>
+              <span class="smoke">💨</span>
+              <span class="wax"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Candle 3">
+              <span class="flame"></span>
+              <span class="smoke">💨</span>
+              <span class="wax"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Candle 4">
+              <span class="flame"></span>
+              <span class="smoke">💨</span>
+              <span class="wax"></span>
+            </button>
+            <button class="candle" type="button" aria-label="Candle 5">
+              <span class="flame"></span>
+              <span class="smoke">💨</span>
+              <span class="wax"></span>
+            </button>
+          </div>
+          <div class="cake-frosting"></div>
+          <div class="cake-tier-top">
+            <span>PALAK MA'AM</span>
+          </div>
+          <div class="cake-tier-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Secret Envelope (inspired by classic birthday reveals) -->
+    <section class="section" id="secret-envelope">
+      <div class="section-head">
+        <span class="section-tag">✉️ CLASSIFIED BIRTHDAY DISPATCH</span>
+        <h2>One Secret Letter for Palak Ma'am</h2>
+        <p>Click the envelope to unseal the official (slightly emotional, mostly funny) note.</p>
+      </div>
+
+      <div class="envelope-stage">
+        <button class="envelope-box" id="envelope-box" type="button" aria-expanded="false">
+          <span class="envelope-flap"></span>
+          <span class="envelope-seal">👑 OPEN ME</span>
+          <span class="envelope-front">
+            <strong>TO: Palak Yadav Ma'am</strong>
+            <span>FROM: Your Favorite Chaotic Crew</span>
+          </span>
+        </button>
+
+        <article class="letter-card hidden" id="letter-card">
+          <div class="letter-top">
+            <span>💌 OFFICIAL BIRTHDAY LETTER</span>
+            <button id="close-letter-btn" class="btn btn-small btn-outline" type="button">
+              Close ✕
+            </button>
+          </div>
+          <p class="typewriter-line" id="letter-body"></p>
+          <p class="letter-sign">— With endless respect, laughs &amp; zero excuses today 🎂</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Runaway Button Treat Trap -->
+    <section class="section" id="treat-petition">
+      <div class="trap-card">
+        <span class="section-tag">⚖️ SUPREME BIRTHDAY COURT</span>
+        <h2>Ma'am, Are You Giving Us a Birthday Party / Treat?</h2>
+        <p class="trap-sub" id="trap-sub">
+          Please select an honest, completely unpressured answer below:
+        </p>
+
+        <div class="trap-arena" id="trap-arena">
+          <button id="yes-treat-btn" class="btn btn-yes btn-lg" type="button">
+            🥳 Yes, Party Is On Me!
+          </button>
+          <button id="no-treat-btn" class="btn btn-no btn-lg" type="button">
+            🙅‍♀️ No Treat Today
+          </button>
+        </div>
+
+        <div class="voucher-box hidden" id="voucher-box">
+          <div class="voucher-stamp">APPROVED ✅</div>
+          <h3>🎟️ OFFICIAL BIRTHDAY TREAT VOUCHER</h3>
+          <p>
+            This digital certificate confirms that <strong>Palak Yadav Ma'am</strong> graciously
+            (and totally voluntarily) agreed to celebrate in style! Redeemable for cake, samosas,
+            chai, or whatever makes everyone smile.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funny Wishes Wall -->
+    <section class="section" id="wishes-wall">
+      <div class="section-head">
+        <span class="section-tag">💌 THE FAN CLUB BOARD</span>
+        <h2>Official Birthday Wishes &amp; Mild Roasts</h2>
+        <p>Add your own funny birthday note below (saved in your browser).</p>
+      </div>
+
+      <div class="wishes-layout">
+        <div class="wishes-grid" id="wishes-grid"></div>
+
+        <form class="wish-form" id="wish-form">
+          <h3>✍️ Sign the Birthday Card</h3>
+          <label>
+            Your Name / Alias
+            <input
+              type="text"
+              id="wish-author"
+              placeholder="e.g. Backbencher #1"
+              maxlength="40"
+              required
+            />
+          </label>
+          <label>
+            Your Birthday Message for Palak Ma'am
+            <textarea
+              id="wish-message"
+              rows="3"
+              placeholder="Write something iconic, wholesome, or mildly funny..."
+              maxlength="220"
+              required
+            ></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">📌 Pin Wish to Board</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        Made with maximum respect &amp; mild chaos for <strong>Palak Yadav Ma'am</strong> 🎂✨
+      </p>
+      <p class="footer-note">
+        100% static HTML/CSS/JS site • Ready for GitHub Pages
+      </p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
